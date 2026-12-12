@@ -1,0 +1,62 @@
+[
+  {
+    "Author": "chudpert57",
+    "Name": "gip",
+    "InternalName": "TeaFateEcho",
+    "AssemblyVersion": "0.1.0.0",
+    "Description": "In The Epic of Alexander (Ultimate), prints who has Defamation / Shared Sentence / Aggravated Assault (Fate A) and the Light/Dark beacons and Dark roles (Fate B) to your Echo chat. Nothing is sent to other players.",
+    "Punchline": "Echoes who has which Fate Calibration mechanic (local chat only).",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/bongkrille-sudo/chudpert57",
+    "Tags": [
+      "TEA",
+      "ultimate"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "AcceptsFeedback": false,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://github.com/bongkrille-sudo/chudpert57/raw/main/gyip.zip",
+    "DownloadLinkUpdate": "https://github.com/bongkrille-sudo/chudpert57/raw/main/gyip.zip",
+    "DownloadLinkTesting": "https://github.com/bongkrille-sudo/chudpert57/raw/main/gyip.zip"
+  },
+  {
+    "Author": "Nainaiowo",
+    "Name": "the larp knows no limits + limit cut",
+    "InternalName": "TheLarpKnowsNoLimitsPlusLimitCut",
+    "AssemblyVersion": "0.1.0.33",
+    "Description": "i'm not using splatoon bro",
+    "Punchline": "i'm not using splatoon bro",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Nainaiowo/dmu-p4-debuff-helper",
+    "IconUrl": "https://raw.githubusercontent.com/Nainaiowo/dmu-p4-debuff-helper/main/assets/icon.png",
+    "Changelog": "P2 Kefka Trine: optional 6y circles at the corners of the falling triangles for the last 3 seconds before they explode (off by default, settings have a preview). Forsaken partner check: pick your partner and a thick black border (thickness adjustable) is drawn around the icon when you have to swap (melee DPS and tanks swap when you share an assignment; toggle for fake melees). Forsaken reads stack / spread / cone from the head marker the game puts on you. Icon size in pixels with -/+ buttons. Future's End / Past's End can be printed to the echo and/or sent to party chat on every cast. The technical sections (markers, status ids, event log) are hidden; /dmuforsaken debug shows them.",
+    "Tags": [
+      "blackhole",
+      "debuff",
+      "dmu",
+      "ice",
+      "kefka",
+      "lightning",
+      "p3",
+      "p4",
+      "splatoon",
+      "ultimate"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "AcceptsFeedback": false,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://github.com/bongkrille-sudo/chudpert57/raw/main/larp.zip",
+    "DownloadLinkUpdate": "https://github.com/bongkrille-sudo/chudpert57/raw/main/larp.zip",
+    "DownloadLinkTesting": "https://github.com/bongkrille-sudo/chudpert57/raw/main/larp.zip"
+  }
+]
