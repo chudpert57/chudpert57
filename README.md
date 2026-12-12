@@ -16,7 +16,7 @@ You need [XIVLauncher](https://goatcorp.github.io/) with Dalamud enabled.
 3. Paste this link into the empty box at the bottom:
 
    ```
-   https://raw.githubusercontent.com/bongkrille-sudo/chudpert57/main/repo.json
+   https://raw.githubusercontent.com/chudpert57/chudpert57/main/repo.json
    ```
 
 4. Click the **+** button, then **Save and Close**.

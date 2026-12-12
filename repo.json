@@ -7,7 +7,7 @@
     "Description": "In The Epic of Alexander (Ultimate), prints who has Defamation / Shared Sentence / Aggravated Assault (Fate A) and the Light/Dark beacons and Dark roles (Fate B) to your Echo chat. Nothing is sent to other players.",
     "Punchline": "Echoes who has which Fate Calibration mechanic (local chat only).",
     "ApplicableVersion": "any",
-    "RepoUrl": "https://github.com/bongkrille-sudo/chudpert57",
+    "RepoUrl": "https://github.com/chudpert57/chudpert57",
     "Tags": [
       "TEA",
       "ultimate"
@@ -20,9 +20,9 @@
     "AcceptsFeedback": false,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/bongkrille-sudo/chudpert57/raw/main/gyip.zip",
-    "DownloadLinkUpdate": "https://github.com/bongkrille-sudo/chudpert57/raw/main/gyip.zip",
-    "DownloadLinkTesting": "https://github.com/bongkrille-sudo/chudpert57/raw/main/gyip.zip"
+    "DownloadLinkInstall": "https://github.com/chudpert57/chudpert57/raw/main/gyip.zip",
+    "DownloadLinkUpdate": "https://github.com/chudpert57/chudpert57/raw/main/gyip.zip",
+    "DownloadLinkTesting": "https://github.com/chudpert57/chudpert57/raw/main/gyip.zip"
   },
   {
     "Author": "Nainaiowo",
@@ -55,8 +55,8 @@
     "AcceptsFeedback": false,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/bongkrille-sudo/chudpert57/raw/main/larp.zip",
-    "DownloadLinkUpdate": "https://github.com/bongkrille-sudo/chudpert57/raw/main/larp.zip",
-    "DownloadLinkTesting": "https://github.com/bongkrille-sudo/chudpert57/raw/main/larp.zip"
+    "DownloadLinkInstall": "https://github.com/chudpert57/chudpert57/raw/main/larp.zip",
+    "DownloadLinkUpdate": "https://github.com/chudpert57/chudpert57/raw/main/larp.zip",
+    "DownloadLinkTesting": "https://github.com/chudpert57/chudpert57/raw/main/larp.zip"
   }
 ]
