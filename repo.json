@@ -58,5 +58,31 @@
     "DownloadLinkInstall": "https://github.com/chudpert57/chudpert57/raw/main/larp.zip",
     "DownloadLinkUpdate": "https://github.com/chudpert57/chudpert57/raw/main/larp.zip",
     "DownloadLinkTesting": "https://github.com/chudpert57/chudpert57/raw/main/larp.zip"
+  },
+  {
+    "Author": "you",
+    "Name": "Guppy",
+    "InternalName": "Guppy",
+    "AssemblyVersion": "4.4.2.0",
+    "Description": "r",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "combat",
+      "weaving",
+      "animation lock"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "r",
+    "AcceptsFeedback": true,
+    "RepoUrl": "https://github.com/chudpert57/chudpert57",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://github.com/chudpert57/chudpert57/raw/main/guppy.zip",
+    "DownloadLinkUpdate": "https://github.com/chudpert57/chudpert57/raw/main/guppy.zip",
+    "DownloadLinkTesting": "https://github.com/chudpert57/chudpert57/raw/main/guppy.zip"
   }
 ]
