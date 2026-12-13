@@ -20,9 +20,9 @@
     "AcceptsFeedback": false,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/chudpert57/chudpert57/raw/main/gyip.zip",
-    "DownloadLinkUpdate": "https://github.com/chudpert57/chudpert57/raw/main/gyip.zip",
-    "DownloadLinkTesting": "https://github.com/chudpert57/chudpert57/raw/main/gyip.zip"
+    "DownloadLinkInstall": "https://github.com/chudpert57/chudpert57/raw/main/gip.zip",
+    "DownloadLinkUpdate": "https://github.com/chudpert57/chudpert57/raw/main/gip.zip",
+    "DownloadLinkTesting": "https://github.com/chudpert57/chudpert57/raw/main/gip.zip"
   },
   {
     "Author": "Nainaiowo",
@@ -65,7 +65,9 @@
     "InternalName": "Guppy",
     "AssemblyVersion": "4.4.2.0",
     "Description": "r",
+    "Punchline": "r",
     "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/chudpert57/chudpert57",
     "Tags": [
       "combat",
       "weaving",
@@ -76,9 +78,7 @@
     "LoadSync": false,
     "CanUnloadAsync": false,
     "LoadPriority": 0,
-    "Punchline": "r",
-    "AcceptsFeedback": true,
-    "RepoUrl": "https://github.com/chudpert57/chudpert57",
+    "AcceptsFeedback": false,
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadLinkInstall": "https://github.com/chudpert57/chudpert57/raw/main/guppy.zip",
